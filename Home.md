@@ -1,1 +1,1 @@
-Welcome to the thisISATEST wiki!
+Welcome to the thisisatest wiki!
