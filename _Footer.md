@@ -1,0 +1,1 @@
+My new footer that will show at the bottom of the pages.
